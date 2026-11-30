@@ -1,0 +1,2 @@
+goal_id,user_id,goal_name,target_amount,current_amount,deadline,status,current_savings,created_at
+G00001,U006,shadi,10000000.00,,2030-12-12,,50000.00,2026-11-29 18:52:59

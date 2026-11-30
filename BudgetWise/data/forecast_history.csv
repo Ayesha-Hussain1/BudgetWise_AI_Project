@@ -1,0 +1,6 @@
+forecast_id,user_id,forecast_date,predicted_month,predicted_expenses,predicted_income,predicted_savings,model_name,forecast_month,prediction_date,income,income_source,estimated_balance,actual_expenses,prediction_error
+,U150,,,12714.555,,,Random Forest Regression,2025-01,,,,,,
+F00001,U137,,,7898.71,,,RandomForestRegressor(n=200),2025-01,2026-11-29,20000.00,user_provided,12101.29,,
+F00002,U137,,,7223.00,,,RandomForestRegressor(n=200),2025-02,2026-11-29,20000.00,user_provided,12777.00,,
+F00003,U137,,,7898.71,,,RandomForestRegressor(n=200),2025-01,2026-11-30,20000.00,user_provided,12101.29,,
+F00004,U137,,,7223.00,,,RandomForestRegressor(n=200),2025-02,2026-11-30,20000.00,user_provided,12777.00,,
