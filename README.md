@@ -1,10 +1,6 @@
 # BudgetWise_AI_Project
 BudgetWise is a Python-based AI personal finance manager featuring Genetic Algorithm budget optimisation, Random Forest expense forecasting, savings goal tracking, IQR-based anomaly detection, and an interactive financial dashboard to help users make smarter financial decisions.
-
-
-# BudgetWise
-
-BudgetWise is a personal finance application built in Python that helps turn raw spending records into clear financial decisions. Instead of working as separate scripts, five modules connect through a single entry point (`main.py`) and a shared `DataHandler` layer over one transaction dataset.
+It is a personal finance application that helps turn raw spending records into clear financial decisions. Instead of working as separate scripts, five modules connect through a single entry point (`main.py`) and a shared `DataHandler` layer over one transaction dataset.
 
 ## Features and Modules
 
